@@ -1,0 +1,5 @@
+{
+  "name": "Baldur's Gate 3 Architect",
+  "description": "A dynamic character build generator and viewer for Baldur's Gate 3, powered by Gemini AI.",
+  "requestFramePermissions": []
+}
